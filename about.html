@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us — WanderWise</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">WanderWise</h1>
+      <nav class="nav" id="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>About Us</h2>
+      <p>WanderWise is a student project created to help travelers discover destinations matched to preferences. Our goal is to provide clear, visual recommendations with easy navigation and personalized suggestions.</p>
+      <h3>Our values</h3>
+      <ul>
+        <li>User-first design</li>
+        <li>Clear and helpful content</li>
+        <li>Fast, accessible pages</li>
+      </ul>
+
+      <h3>Team</h3>
+      <p>Project owner: <strong>DARSHAN RAVAL</strong></p>
+      <p>Counselor / Instructor: <strong>Priyanka Mam</strong></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year2"></span> WanderWise</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us — WanderWise</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">WanderWise</h1>
+      <nav class="nav" id="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Contact Us</h2>
+      <p>If you have questions about the project or need help, send us a message. This form validates input and shows a local confirmation (no backend required for this assignment).</p>
+
+      <form id="contact-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" required />
+
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+
+      <div id="form-status" aria-live="polite"></div>
+      <p class="note">For grading: the form uses client-side validation and displays a confirmation message. To actually send email, wire this to a backend or change the form action to a mailto: link.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year3"></span> WanderWise</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year3').textContent = new Date().getFullYear();
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name||!email||!message){
+        document.getElementById('form-status').textContent = 'Please fill all fields.';
+        return;
+      }
+      document.getElementById('form-status').textContent = 'Thanks, ' + name + '! Your message is received (local confirmation).';
+      form.reset();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WanderWise — Travel Recommendations</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">WanderWise</h1>
+      <nav class="nav" id="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Find your perfect trip</h2>
+      <p class="lead">WanderWise helps you discover ideal destinations based on your travel preferences — beaches, temples, or country-focused suggestions with photos and detailed descriptions.</p>
+    </section>
+
+    <section class="controls card">
+      <h3>Tell us what you like</h3>
+      <div class="controls-row">
+        <label>
+          <input type="radio" name="pref" value="beach" checked /> Beach
+        </label>
+        <label>
+          <input type="radio" name="pref" value="temple" /> Temple
+        </label>
+        <label>
+          <input type="radio" name="pref" value="country" /> By Country
+        </label>
+        <select id="country-select" aria-label="Choose country">
+          <option value="thailand">Thailand</option>
+          <option value="india">India</option>
+          <option value="greece">Greece</option>
+        </select>
+        <button id="show-reco">Show Recommendations</button>
+      </div>
+    </section>
+
+    <section id="recommendations" class="card">
+      <!-- JavaScript will populate recommendations here -->
+    </section>
+
+    <section class="grid card">
+      <article>
+        <h4>Quick Picks</h4>
+        <ul>
+          <li>Family-friendly beaches</li>
+          <li>Spiritual temple tours</li>
+          <li>Country spotlight suggestions</li>
+        </ul>
+      </article>
+
+      <article>
+        <h4>Multimedia</h4>
+        <p>Each recommendation includes images and a short description to help your decision.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> WanderWise — built by DARSHAN RAVAL</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
